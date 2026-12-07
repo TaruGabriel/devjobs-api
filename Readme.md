@@ -31,3 +31,9 @@ http://127.0.0.1:8001
 - Data validation & Serialization
 - Application system (Relationships)
 - Modular Architecture (Router/Controller/Service)
+
+
+
+
+
+Created by: Gabriel 
